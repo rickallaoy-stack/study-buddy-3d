@@ -1,0 +1,48 @@
+{
+  "schema": 3,
+  "package": "study_buddy",
+  "entries": [
+    {
+      "family": "material",
+      "id": "materials",
+      "file": "opengl_es/material.materials.4bb3873b.index.json",
+      "stamp": "f270e58c48067831",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "materials",
+      "file": "opengl_es_vulkan/material.materials.c4ffa3cb.index.json",
+      "stamp": "b39163f1186866c2",
+      "target": "openglEs,vulkan"
+    },
+    {
+      "family": "material",
+      "id": "materials#shaderbundle",
+      "file": "opengl_es/material.materials.4bb3873b.shaderbundle",
+      "stamp": "f270e58c48067831",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "materials#shaderbundle",
+      "file": "opengl_es_vulkan/material.materials.c4ffa3cb.shaderbundle",
+      "stamp": "b39163f1186866c2",
+      "target": "openglEs,vulkan"
+    },
+    {
+      "family": "material",
+      "id": "materials#sidecar",
+      "file": "opengl_es/material.materials.4bb3873b.fmat.json",
+      "stamp": "f270e58c48067831",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "materials#sidecar",
+      "file": "opengl_es_vulkan/material.materials.c4ffa3cb.fmat.json",
+      "stamp": "b39163f1186866c2",
+      "target": "openglEs,vulkan"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "package": "study_buddy",
+  "bundleName": "materials",
+  "shaderBundleFileName": "material.materials.4bb3873b.shaderbundle",
+  "sidecarFileName": "material.materials.4bb3873b.fmat.json",
+  "materials": {
+    "FocusOrb": {
+      "entryName": "FocusOrb",
+      "source": "assets/shaders/focus_orb.fmat"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 3,
+  "package": "flutter_scene",
+  "entries": [
+    {
+      "family": "material",
+      "id": "physical",
+      "file": "opengl_es/material.physical.8a2de6f9.index.json",
+      "stamp": "099bab5c133eab52",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "physical",
+      "file": "opengl_es_vulkan/material.physical.3670213a.index.json",
+      "stamp": "6fb743223c74823b",
+      "target": "openglEs,vulkan"
+    },
+    {
+      "family": "material",
+      "id": "physical#shaderbundle",
+      "file": "opengl_es/material.physical.8a2de6f9.shaderbundle",
+      "stamp": "099bab5c133eab52",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "physical#shaderbundle",
+      "file": "opengl_es_vulkan/material.physical.3670213a.shaderbundle",
+      "stamp": "6fb743223c74823b",
+      "target": "openglEs,vulkan"
+    },
+    {
+      "family": "material",
+      "id": "physical#sidecar",
+      "file": "opengl_es/material.physical.8a2de6f9.fmat.json",
+      "stamp": "099bab5c133eab52",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "physical#sidecar",
+      "file": "opengl_es_vulkan/material.physical.3670213a.fmat.json",
+      "stamp": "6fb743223c74823b",
+      "target": "openglEs,vulkan"
+    },
+    {
+      "family": "shaderBundle",
+      "id": "base",
+      "file": "opengl_es/shaderbundle.base.11b75920.shaderbundle",
+      "stamp": "9989b189e1c672a3",
+      "target": "openglEs"
+    },
+    {
+      "family": "shaderBundle",
+      "id": "base",
+      "file": "opengl_es_vulkan/shaderbundle.base.b9e44594.shaderbundle",
+      "stamp": "83669144108c2956",
+      "target": "openglEs,vulkan"
+    }
+  ]
+}

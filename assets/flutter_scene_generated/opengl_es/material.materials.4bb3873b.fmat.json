@@ -1,0 +1,48 @@
+{
+  "FocusOrb": {
+    "name": "FocusOrb",
+    "framework_varying_schema": 2,
+    "domain": "surface",
+    "shading_model": "lit",
+    "blending": "opaque",
+    "culling": "back",
+    "uniform_block": "MaterialParams",
+    "attributes": [],
+    "parameters": [
+      {
+        "name": "u_time",
+        "type": "float",
+        "default": 0.0
+      },
+      {
+        "name": "u_progress",
+        "type": "float",
+        "default": 0.35
+      },
+      {
+        "name": "u_color_a",
+        "type": "vec3",
+        "default": [
+          0.95,
+          0.62,
+          0.2
+        ]
+      },
+      {
+        "name": "u_color_b",
+        "type": "vec3",
+        "default": [
+          0.42,
+          0.25,
+          0.92
+        ]
+      },
+      {
+        "name": "u_pulse",
+        "type": "float",
+        "default": 0.0
+      }
+    ],
+    "samplers": []
+  }
+}
